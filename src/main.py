@@ -1,36 +1,19 @@
-# Practice Variables and Data Types
+# Basic String Practice
 
-name = "Sora"
-age = 18
-height = 4.6
-gender = "female"
-health = 100
-alive = True
+name = input("Enter character name: ").strip().title()
 
-bonus_health = int(input("Enter bonus health: "))
-health += bonus_health
+if name:
+    names = name.split()
 
-print()
+    print(f"Character Name: {name}")
+    print(f"First Name: {names[0]}")
 
-print(f"Name: {name}")
-print(f"Age: {age}")
-print(f"Height: {height}")
-print(f"Gender: {gender}")
-print(f"Health: {health}")
-print(f"Is alive = {alive}")
+    print(f"Last Name: {names[-1]}" if len(names) > 1 else "No last name found...")
 
-print()
-print(type(name))
-print(type(age))
-print(type(height))
-print(type(gender))
-print(type(health))
-print(type(alive))
+    print(f"Characters (excluding spaces): {len(name.replace(" ", ""))}")
 
-print()
-health += 20
-print(f"Updated Health: {health}")
-age -= 1
-print(f"Updated Age: {age}")
-age = str(age)
-print(type(age))
+    print(f"Uppercase: {name.upper()}")
+    print(f"Reversed: {name[::-1]}")
+
+else:
+    print("No name found...")
